@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <linearGradient id="fireGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c74607"/>
+      <stop offset="50%" stop-color="#ff7b10"/>
+      <stop offset="100%" stop-color="#ffc070"/>
+    </linearGradient>
+    <linearGradient id="bunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="102" fill="#18181b" stroke="url(#fireGrad)" stroke-width="6"/>
+  <circle cx="110" cy="110" r="92" fill="none" stroke="#ff7b10" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.6"/>
+  <path d="M110 24 C122 45, 145 55, 140 82 C137 95, 125 102, 110 102 C95 102, 83 95, 80 82 C75 55, 98 45, 110 24 Z" fill="url(#fireGrad)"/>
+  <path d="M110 42 C117 56, 128 63, 125 79 C123 87, 117 92, 110 92 C103 92, 97 87, 95 79 C92 63, 103 56, 110 42 Z" fill="#fef3c7" opacity="0.85"/>
+  <path d="M56 105 C56 82, 164 82, 164 105 Z" fill="url(#bunGrad)"/>
+  <ellipse cx="90" cy="92" rx="3" ry="1.8" fill="#fef3c7" transform="rotate(-15 90 92)"/>
+  <ellipse cx="112" cy="89" rx="3" ry="1.8" fill="#fef3c7"/>
+  <ellipse cx="132" cy="93" rx="3" ry="1.8" fill="#fef3c7" transform="rotate(15 132 93)"/>
+  <path d="M52 108 L168 108 L162 116 L142 113 L126 123 L110 113 L92 121 L74 113 L58 116 Z" fill="#facc15"/>
+  <rect x="50" y="116" width="120" height="16" rx="8" fill="#451a03"/>
+  <line x1="65" y1="120" x2="75" y2="128" stroke="#1c1917" stroke-width="3" stroke-linecap="round"/>
+  <line x1="95" y1="120" x2="105" y2="128" stroke="#1c1917" stroke-width="3" stroke-linecap="round"/>
+  <line x1="125" y1="120" x2="135" y2="128" stroke="#1c1917" stroke-width="3" stroke-linecap="round"/>
+  <line x1="148" y1="120" x2="156" y2="128" stroke="#1c1917" stroke-width="3" stroke-linecap="round"/>
+  <path d="M56 135 L164 135 C164 146, 152 150, 110 150 C68 150, 56 146, 56 135 Z" fill="url(#bunGrad)"/>
+  <text x="110" y="175" text-anchor="middle" fill="#ffffff" font-family="Oswald, sans-serif" font-weight="700" font-size="21" letter-spacing="2">BRASA &amp; FOGO</text>
+  <text x="110" y="191" text-anchor="middle" fill="#ff9a37" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="9" letter-spacing="3.5">CRAFT BURGER</text>
+</svg>
